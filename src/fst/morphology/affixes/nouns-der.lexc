@@ -48,7 +48,7 @@ LEXICON DER/EJ
 +N+Der/mušš+Sg+Abe:%>яһта   # ; !-(ъ|ь|ҍ)яһта
 
 +N+Der/mušš+Pl+Nom:%>й      # ; !-(э|ӭ|е)й
-+N+Der/mušš+Pl+Gen:%%>е     # ; !-(ъ|ь|ҍ)е
++N+Der/mušš+Pl+Gen:%>е      # ; !-(ъ|ь|ҍ)е
 +N+Der/mušš+Pl+Acc:%>етҍ    # ; !-(ъ|ь|ҍ)етҍ
 +N+Der/mušš+Pl+Ill:%>етҍ    # ; !-(ъ|ь|ҍ)етҍ
 +N+Der/mušš+Pl+Loc:%>енҍ    # ; !-(ъ|ь|ҍ)енҍ

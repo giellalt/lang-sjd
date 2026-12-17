@@ -16,11 +16,88 @@
 !! # Kildin Saami nouns
 
 LEXICON Noun !!= * @CODE@
-вуэннч N2-CLU-JE ;
-ча̄дзь N2-AFF ;
-!кулль:ку%{E%}лль IA-uu_ue_uu-XX ;
-ку:ку%{E%} IA-uu_ue_uu-XX ;
 
+!!IA
+
+!!IA-ɨ_ɨ_ɨ-XX_X
+тыввь:тывв       IA-ɨ_ɨ_ɨ-XX_X ;
+!луджь IA-ɨ_ɨ_ɨ-XX_X ;
+
+!!IA-ɨ_ɨ_ɨ-JJ_J
+ыйй:ы IA-ɨ_ɨ_ɨ-JJ_J ;
+
+!!IA-uu_ue_uu-XX_X
+кӯлль:кӯ%^1VOWлл IA-uu_ue_uu-XX_X ;
+нӯррь:нӯ%^1VOWрр IA-uu_ue_uu-XX_X ;
+рӯввь:рӯ%^1VOWвв IA-uu_ue_uu-XX_X ;
+сӯлль:сӯ%^1VOWлл IA-uu_ue_uu-XX_X ;
+
+!!!IA-uu_ue_uu-XXX_XX
+!кӯссь:кӯсс IA-uu_ue_uu-XXX_XX ;
+
+!!!IA-ii_ie_ii-XX_Y
+!сӣссь:сӣсс IA-ii_ie_ii-XX_Y ;
+сӣссь:сӣсс IA-ii_ie_ii-XX_Y ;
+
+!!!IA-aa_aa_åå-XX_X
+!ва̄лль:ва̄лл IA-aa_aa_åå-XX_X ;
+!ва̄ррь:ва̄рр IA-aa_aa_åå-XX_X ;
+!ка̄ннҍ:ка̄нн IA-aa_aa_åå-XX_X ;
+!ка̄ррь:ка̄рр IA-aa_aa_åå-XX_X ;
+!ла̄ввь:ла̄вв IA-aa_aa_åå-XX_X ;
+!ма̄лль:ма̄лл IA-aa_aa_åå-XX_X ;
+!па̄лль:па̄лл IA-aa_aa_åå-XX_X ;
+!па̄ннҍ:па̄нн IA-aa_aa_åå-XX_X ;
+!са̄ннҍ:са̄нн IA-aa_aa_åå-XX_X ;
+!ча̄дзь IA-aa_aa_åå-XX_X ;
+
+!!!IA-aa_aa_åå-XXX_XX
+!а̄шшь:а̄шш   IA-aa_aa_åå-XXX_XX ;
+!ня̄ввь:ня̄вв IA-aa_aa_åå-XXX_XX ;
+
+!!!IA-ue_ua_uu-XX_X
+!вуэннь:вуэнн IA-ue_ua_uu-XX_X ;
+!туэлль:туэлл IA-ue_ua_uu-XX_X ;
+!шуэннь:шуэнн IA-ue_ua_uu-XX_X ;
+!куэшшь:куэшш IA-ue_ua_uu-XX_X ;
+
+!!!IA-ue_ua_uu-XX_Y
+!ра̄ссь:ра̄сс IA-ue_ua_uu-XX_Y ;
+
+!!!IA-ie_ea_ii-XXX_XX
+!пе̄ссь:пе̄сс IA-ie_ea_ii-XXX_XX ;
+
+!!!IA-ie_ea_ii-XX_X
+!е̄ннҍ:е̄нн   IA-ie_ea_ii-XX_X ;
+!ше̄ннҍ:ше̄нн IA-ie_ea_ii-XX_X ;
+!не̄шшь:не̄шш IA-ie_ea_ii-XX_X ;
+!ше̄шшь:ше̄шш IA-ie_ea_ii-XX_X ;
+!пе̄дзь IA-ie_ea_ii-XX_X ;
+!ке̄джь IA-ie_ea_ii-XX_X ;
+
+!!!IA-ie_ea_ii-XX_Y
+!ке̄ссь:ке̄сс IA-ie_ea_ii-XX_Y ;
+
+!!!IA-a_a_e-XX_X
+!ланнҍ:ланн IA-a_a_e-XX_X ;
+!маннь:манн IA-a_a_e-XX_X ;
+!маннҍ:манн IA-a_a_e-XX_X ;
+!саррь:сарр IA-a_a_e-XX_X ;
+!аджь IA-a_a_e-XX_X ;
+
+!!!IA-a_a_e-XX_Y
+!вашшь:вашш IA-a_a_e-XX_Y ;
+!ла̄шшь:ла̄шш IA-a_a_e-XX_Y ;
+!пассь:пасс IA-a_a_e-XX_Y ;
+
+!!!IA-u_u_u-XX_X
+!нюннҍ:нюнн IA-u_u_u-XX_X ;
+
+!!!IA-å_å_o-XX_X 
+!поаннҍ:поанн IA-å_å_o-XX_X ;
+
+ре̄ммь OAHPA_N ; !??ре̄мм
+вуэннч N2-CLU-JE ;
 грӯша KNIIGA ;
 кнӣга KNIIGA ;
 ко̄рэб KOOREB ;
@@ -45,7 +122,6 @@ LEXICON Noun !!= * @CODE@
 вэ̄ррпэ̄ййнэмушш 1DA ;
 ёгк 1DA "река / river" ;
 е̄кесьпоррмушш 1DA ;
-ыйй 1DA "ночь / night" ;
 ӣнцэсьпоррмушш 1DA ;
 ке̄ххьпнэсспоаввчсэмушш 1DA ;
 кӣдткоаллдэгк 1DA ;
@@ -76,10 +152,7 @@ LEXICON Noun !!= * @CODE@
 шэ̄ӈӈ 1DA "шторм / storm" ;
 ылл 1DA "уголь / coal" ;
 эхтнэгк 1DA "союз / union" ;
-!аджь 1DA "отец / father" ;
 !на̄һпь 1DA "чашка / cup" ; ! spelling variant на̄ххьп (in Kert 1986 [and the Aнтонова system])
-ка̄ррь 1DA "посуда / dish" ;
-ке̄джь 1DA "конец / end" ;
 
 !! class1 orth. дт/ill. ӭ
 кӣдт 1DB "рука / hand, arm" ;!xx-->x
@@ -97,10 +170,8 @@ LEXICON Noun !!= * @CODE@
 на̄ввьт 2D "зверь / wild animal, (wild) beast" ;
 
 !! ## 3. declension (class 7) no stem gradation
-кӯссь 3D "гость / guest" ;
 пысс 3D "ружьё / gun" ;
 па̄лл 3D "мяч / ball" ;
-а̄шшь 3D "просьба / request | application" ;
 
 !! ## 4. declension (classes 3, 5) !these are two different declesions: the "puaz-class" and the "cyza-class"
 пуаз:пуадз 4D "олень / reindeer" ; ! no Nom generated!
@@ -140,7 +211,6 @@ LEXICON Noun !!= * @CODE@
 а̄ввьль OAHPA_N ;
 а̄ввьн OAHPA_N ;
 а̄д OAHPA_N ;
-а̄джь OAHPA_N ;
 а̄джя OAHPA_N ;
 а̄йев OAHPA_N ;
 а̄йй OAHPA_N ;
@@ -162,7 +232,6 @@ LEXICON Noun !!= * @CODE@
 а̄ххьк OAHPA_N ;
 а̄ҏҏьтпелльтаффьт OAHPA_N ;
 аббрьоаз OAHPA_N ;
-аджь OAHPA_N ;
 аджя OAHPA_N ;
 адтъешь OAHPA_N ;
 алльм OAHPA_N ;
@@ -174,14 +243,11 @@ LEXICON Noun !!= * @CODE@
 боаран OAHPA_N ;
 брага OAHPA_N ;
 ва̄йймль OAHPA_N ;
-ва̄лль OAHPA_N ;
 ва̄лтха OAHPA_N ;
 ва̄ннцэнҍ OAHPA_N ;
 ва̄пьс OAHPA_N ;
-ва̄ррь OAHPA_N ;
 вайй OAHPA_N ;
 варенье OAHPA_N ;
-вашшь OAHPA_N ;
 ве̄ххьц OAHPA_N ;
 ве̄шш OAHPA_N ;
 винтер OAHPA_N ;
@@ -203,7 +269,6 @@ LEXICON Noun !!= * @CODE@
 вуэлльк OAHPA_N ;
 вуэлькеськид OAHPA_N ;
 вуэлькесьюлльк OAHPA_N ;
-вуэннь OAHPA_N ;
 вуэннҍт OAHPA_N ;
 вуэнҍтэсь OAHPA_N ;
 вуэпьсей OAHPA_N ;
@@ -265,7 +330,6 @@ LEXICON Noun !!= * @CODE@
 е̄кьнэнч OAHPA_N ;
 е̄ллемсайй OAHPA_N ;
 е̄мьперь OAHPA_N ;
-е̄ннҍ OAHPA_N ;
 е̄ррк OAHPA_N ;
 е̄ҏҏьт OAHPA_N ;
 еммьнэ OAHPA_N ;
@@ -288,7 +352,6 @@ LEXICON Noun !!= * @CODE@
 ка̄льпесь OAHPA_N ;
 ка̄мьпель OAHPA_N ;
 ка̄ннт OAHPA_N ;
-ка̄ннҍ OAHPA_N ;
 ка̄ннҍпура OAHPA_N ;
 ка̄ннҍт OAHPA_N ;
 ка̄ннҍц OAHPA_N ;
@@ -309,14 +372,12 @@ LEXICON Noun !!= * @CODE@
 карьнэльлаввь OAHPA_N ;
 ке̄бп OAHPA_N ;
 ке̄ддҍк OAHPA_N ;
-ке̄ссь OAHPA_N ;
 ке̄ссьманн OAHPA_N ;
 ке̄ттҍк OAHPA_N ;
 ке̄ххпнэсс OAHPA_N ;
 ке̄ххпнэссжоарркэбп OAHPA_N ;
 кеддҍк OAHPA_N ;
 ко̄ввса OAHPA_N ;
-ко̄йххь OAHPA_N ;
 ко̄ннч OAHPA_N ;
 ко̄нньчпуӈӈ OAHPA_N ;
 ко̄ттк OAHPA_N ;
@@ -365,7 +426,6 @@ LEXICON Noun !!= * @CODE@
 куэххьцев OAHPA_N ;
 куэццькэмь OAHPA_N ;
 куэшка OAHPA_N ;
-куэшшь OAHPA_N ;
 куҏҏк OAHPA_N ;
 кыдт OAHPA_N ;
 кыдтманн OAHPA_N ;
@@ -408,19 +468,15 @@ LEXICON Noun !!= * @CODE@
 кӯттҍк OAHPA_N ;
 кӯттҍккэбп OAHPA_N ;
 кӯшк OAHPA_N ;
-кӯшшь OAHPA_N ;
-ла̄ввь OAHPA_N ;
+кӯшшь OAHPA_N ; !??кӯшш
 ла̄вькэбп OAHPA_N ;
 ла̄вьчузяннт OAHPA_N ;
 ла̄ддҍв OAHPA_N ;
 ла̄ммьп OAHPA_N ;
 ла̄мьпесь OAHPA_N ;
-ла̄ннҍ OAHPA_N ;
 ла̄ттҍк OAHPA_N ;
 ла̄ффьк OAHPA_N ;
-ла̄шшь OAHPA_N ;
 ла̄шшьк OAHPA_N ;
-ланнҍ OAHPA_N ;
 ланнҍваррь OAHPA_N ;
 ле̄ййп OAHPA_N ;
 ле̄ствец OAHPA_N ;
@@ -441,7 +497,6 @@ LEXICON Noun !!= * @CODE@
 ложьбанд OAHPA_N ;
 луа̄шш OAHPA_N ;
 луввьт OAHPA_N ;
-луджь OAHPA_N ;
 луннтнэдант OAHPA_N ;
 луэнн OAHPA_N ;
 луэххк OAHPA_N ;
@@ -470,12 +525,9 @@ LEXICON Noun !!= * @CODE@
 ма̄йххьк OAHPA_N ;
 ма̄карон OAHPA_N ;
 ма̄лець OAHPA_N ;
-ма̄лль OAHPA_N ;
 ма̄нн OAHPA_N ;
 ма̄ннтэр OAHPA_N ;
 маннтъеммьне OAHPA_N ;
-маннь OAHPA_N ;
-маннҍ OAHPA_N ;
 манӭмчалльм OAHPA_N ;
 маӈӈаента OAHPA_N ;
 маӈӈаяххта OAHPA_N ;
@@ -514,7 +566,6 @@ LEXICON Noun !!= * @CODE@
 на̄ххьп OAHPA_N ;
 нарэдт OAHPA_N ;
 не̄дтӭль OAHPA_N ;
-не̄шшь OAHPA_N ;
 ниннч OAHPA_N ;
 ниннчвуайва OAHPA_N ;
 ноа̄врас OAHPA_N ;
@@ -533,12 +584,10 @@ LEXICON Noun !!= * @CODE@
 ню̄ввт OAHPA_N ;
 ню̄ххчемь OAHPA_N ;
 ню̄цкесь OAHPA_N ;
-нюннҍ OAHPA_N ;
 нюннҍкиммьн OAHPA_N ;
 нюххчем OAHPA_N ;
 нюххчманн OAHPA_N ;
 нюэммель OAHPA_N ;
-ня̄ввь OAHPA_N ;
 ня̄ллкас OAHPA_N ;
 ня̄лльм OAHPA_N ;
 ня̄лькесьвунтаскэбп OAHPA_N ;
@@ -579,11 +628,9 @@ LEXICON Noun !!= * @CODE@
 отералльнэххьк OAHPA_N ;
 па̄йххьк OAHPA_N ;
 па̄ллтас OAHPA_N ;
-па̄лль OAHPA_N ;
 па̄лльта OAHPA_N ;
 па̄лльтэсь OAHPA_N ;
 па̄львашш OAHPA_N ;
-па̄ннҍ OAHPA_N ;
 па̄ннҍлыххцэй OAHPA_N ;
 па̄ннҍпасьтэмь OAHPA_N ;
 па̄рнапэҏҏт OAHPA_N ;
@@ -601,11 +648,9 @@ LEXICON Noun !!= * @CODE@
 падеж OAHPA_N ;
 падешш OAHPA_N ;
 пальтэсь OAHPA_N ;
-пассь OAHPA_N ;
 пассьпеййв OAHPA_N ;
 пасьтэмь OAHPA_N ;
 пе̄гкей OAHPA_N ;
-пе̄дзь OAHPA_N ;
 пе̄ййвкэсск OAHPA_N ;
 пе̄лльй OAHPA_N ;
 пе̄лльйхэмь OAHPA_N ;
@@ -615,7 +660,6 @@ LEXICON Noun !!= * @CODE@
 пе̄ннгэнч OAHPA_N ;
 пе̄ннэ OAHPA_N ;
 пе̄рьвесськ OAHPA_N ;
-пе̄ссь OAHPA_N ;
 пе̄ссьмуркоаллем OAHPA_N ;
 пе̄ссьмурр OAHPA_N ;
 пе̄ссьмурркайваш OAHPA_N ;
@@ -648,7 +692,6 @@ LEXICON Noun !!= * @CODE@
 поа̄шшэмгоаррь OAHPA_N ;
 поа̄шшэнҍ OAHPA_N ;
 поалкас OAHPA_N ;
-поаннҍ OAHPA_N ;
 поаррькманн OAHPA_N ;
 поаррькпейв OAHPA_N ;
 поацк-сӣрр OAHPA_N ;
@@ -685,13 +728,11 @@ LEXICON Noun !!= * @CODE@
 пӯллв OAHPA_N ;
 пӯра OAHPA_N ;
 ра̄ввт OAHPA_N ;
-ра̄ссь OAHPA_N ;
 ра̄ӊӊҍц OAHPA_N ;
 райлышькоаз OAHPA_N ;
 раннҍт OAHPA_N ;
 ре̄ввьн OAHPA_N ;
 ре̄мас OAHPA_N ;
-ре̄ммь OAHPA_N ;
 ре̄сторан OAHPA_N ;
 ре̄ххьпенҍсайй OAHPA_N ;
 ремэнҍ OAHPA_N ;
@@ -720,7 +761,6 @@ LEXICON Noun !!= * @CODE@
 рэ̄сс OAHPA_N ;
 рӣммьн OAHPA_N ;
 рӣсс OAHPA_N ;
-рӯввь OAHPA_N ;
 рӯввьдпуар OAHPA_N ;
 рӯввьт OAHPA_N ;
 рӯввьтнаввьл OAHPA_N ;
@@ -734,11 +774,9 @@ LEXICON Noun !!= * @CODE@
 са̄ккьс OAHPA_N ;
 са̄львесь OAHPA_N ;
 са̄львесьпэҏьта OAHPA_N ;
-са̄ннҍ OAHPA_N ;
 са̄ннҍкыррьй OAHPA_N ;
 са̄ррнмушш OAHPA_N ;
 са̄ррнэй OAHPA_N ;
-са̄ррь OAHPA_N ;
 са̄ррьк OAHPA_N ;
 са̄ррьтэӈас OAHPA_N ;
 са̄ттк OAHPA_N ;
@@ -748,7 +786,6 @@ LEXICON Noun !!= * @CODE@
 са̄ххьпе OAHPA_N ;
 сайй OAHPA_N ;
 саййк OAHPA_N ;
-саррь OAHPA_N ;
 сахар OAHPA_N ;
 саянт OAHPA_N ;
 свекла OAHPA_N ;
@@ -785,14 +822,12 @@ LEXICON Noun !!= * @CODE@
 ся̄ххтар OAHPA_N ;
 сӣллт OAHPA_N ;
 сӣря OAHPA_N ;
-сӣссь OAHPA_N ;
 сӯвасмурр OAHPA_N ;
 сӯветҍ OAHPA_N ;
 сӯвехьт OAHPA_N ;
 сӯйнкоссэманн OAHPA_N ;
 сӯйнманн OAHPA_N ;
 сӯккс OAHPA_N ;
-сӯлль OAHPA_N ;
 сӯлльлэсст OAHPA_N ;
 сӯнн OAHPA_N ;
 сӯррмгэдт OAHPA_N ;
@@ -844,9 +879,7 @@ LEXICON Noun !!= * @CODE@
 туннӭпеййв OAHPA_N ;
 туррьп OAHPA_N ;
 туххк OAHPA_N ;
-туэлль OAHPA_N ;
 туэль OAHPA_N ;
-тыввь OAHPA_N ;
 тыввьвудт OAHPA_N ;
 тыһкь OAHPA_N ;
 тэ̄ӈас OAHPA_N ;
@@ -963,17 +996,13 @@ LEXICON Noun !!= * @CODE@
 шалльт OAHPA_N ;
 шамшш OAHPA_N ;
 шаррьй OAHPA_N ;
-ше̄ннҍ OAHPA_N ;
-ше̄шшь OAHPA_N ;
 шкоа̄ххп OAHPA_N ;
 шоабшмушш OAHPA_N ;
-шуэннь OAHPA_N ;
 шышшенҍ OAHPA_N ;
 шэ̄ннтмушш OAHPA_N ;
 шэ̄ннтэмпе̄ййв OAHPA_N ;
 шэллмаш OAHPA_N ;
 шэресь OAHPA_N ;
-шӣшшь OAHPA_N ;
 шӯррпеййв OAHPA_N ;
 ыввьн OAHPA_N ;
 ыгкьсемушш OAHPA_N ;

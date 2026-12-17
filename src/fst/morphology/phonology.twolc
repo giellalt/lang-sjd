@@ -26,21 +26,12 @@ Alphabet
   ӆ Ӆ м М ӎ Ӎ н Н ӊ Ӊ ӈ Ӈ о О !!= * @CODE@ 
   о̄ О̄ п П р Р ҏ Ҏ с С т Т у У !!= * @CODE@ 
   ӯ Ӯ ф Ф х Х ц Ц ч Ч ш Ш щ Щ !!= * @CODE@ 
-  ъ Ъ ы Ы ь Ь ъ Ъ ҍ Ҍ э Э ӭ Ӭ !!= * @CODE@ 
-  э̄ Э̄ ю Ю ю̄ Ю̄ я Я я̄ Я̄         !!= * @CODE@ 
-
-! SNM 13.12.2018: Commented out the following two lines, they caused PUNCT
-! analyses of empty strings. The symbols are not used in any lexc file, which
-! makes the twolc definition useless.
-!  %´:0 
-!  %,:%´
-
-%{E%}:0
-%{E%}:э
+  ъ Ъ ы Ы ь Ь ъ Ъ ҍ Ҍ э Э ы̄ Ы̄ !!= * @CODE@ 
+  ӭ Ӭ э̄ Э̄ ю Ю ю̄ Ю̄ я Я я̄ Я̄     !!= * @CODE@ 
 
 !! ### Trigger symbols
   %^1VOW:0		!!= * @CODE@ Vow trigger for epenthetic -э-
-  %^2VOW:0		!!= * @CODE@ Vow trigger 
+  %^2VOW:0		!!= * @CODE@ Vow trigger
   %^3VOW:0		!!= * @CODE@ Vow trigger 
   %^4VOW:0		!!= * @CODE@ Vow trigger 
   %^5VOW:0		!!= * @CODE@ Vow trigger 
@@ -72,7 +63,6 @@ Alphabet
 ! End of alphabet definitions
 ;
 
-!! ## Sets
 Sets
  C  = б Б в В г Г д Д ж Ж з З һ Һ й Й ҋ Ҋ ј Ј к К л Л ӆ Ӆ м М ӎ Ӎ н Н ӊ Ӊ ӈ Ӈ п П р Р ҏ Ҏ с С т Т ф Ф х Х ц Ц ч Ч ш Ш щ Щ ; !!= * @CODE@ 
  V  = а А ӓ Ӓ а̄ А̄ е Е е̄ Е̄ ё Ё ё̄ Ё̄ и И ӣ Ӣ о О о̄ О̄ у У ӯ Ӯ ы Ы э Э ӭ Ӭ э̄ Э̄ ю Ю ю̄ Ю̄ я Я я̄ Я̄ ; !!= * @CODE@ 
@@ -89,42 +79,61 @@ Sets
  Dummy  = %^WG %^DI %^DPAL %^MON %> %^PAL %^CLPAL ; !!= * @CODE@ 
 
 
-!! # Rule section
 Rules
 
-"Quantitative CG xxy:xy (of nonpal cлusters)"
-!! **@RULENAME@**  e.g. са̄ррн:са̄рн, ко̄ллм:ко̄лм, сыййт:сыйт, etc. 
-Cx:0 <=> V: Cx: _ Cy: %^WG: ; !doesn't work where V=а̄ (combining macron)
- where Cx in ( в л й й й м н н п р ш ш )  
-       Cy in ( т к в н т ч ц ч ч н к т )
-       matched ;
-	      	
+"Quantitative CG of labial continuants"
+в:0 <=> в:в _ %^WG:0 ;
+
+"Quantitative CG of ?? continuants"
+с:0 <=> с:с _ %^WG:0 ;
+
+"Quantitative CG of lateral continuants"
+л:0 <=> л:л _ %^WG:0 ;
+
+"Quantitative CG of nasal continuants"
+н:0 <=> н:н _ %^WG:0 ;
+
+"ie from i before DI 1"
+ӣ:е <=> _ %^2VOW:̄ с:с с:с %^DI:0 ;
+
+"ie from i before DI 2"
+%^2VOW:̄ <=> ӣ:е _ с:с с:с %^DI:0 ;
+
 "Qualitative CG xx:y (of voiced affricates)"      
 !! **@RULENAME@** i.e. джь : жь, дзь : зь, дз : з
 д:0 <=> V: _ Cx: (PALMARK:) %^WG: ; !doesn't work where V=а̄ (combining macron)
  where Cx in ( з ж ) ;
-   
-"Quantitative CG (of continuants)"
-!! **@RULENAME@**  
-Cx:0 <=> V: _ Cx: (PALMARK:) %^WG: ; !doesn't work where V=а̄ (combining macron)
- where Cx in ( в ж з й л м н ӈ р ф х ) ; 
 
-"Insert e in the illative"
-%{E%}:э <=> у:у _ %^DI:0 ;
+!!!"Depalatalisation of V"
+!
+!"ue from u 1" ! Lexikalisches Null zu э
+!%^1VOW:э <=> ӯ:у _ л:л л:л ь: %^DI:0 ;
+!
+!"ue from u 2" ! Ausschluss der Nullrealisierung des zusätzlichen Vokals
+!%^1VOW:0 /<= ӯ:ӯ _ л:л л:л ь: %^DI:0 ;
+!
+!"ue from u 3! !u shortening only with extra V"
+!ӯ:у /<= _ %^1VOW:0 ;
 
-!!"1. Long u becomes short u"
-!!ӯ:у <=> _ 0:э C:* %^DI:0 ;
-!!"2. Insert e after long u"
-!!0:э <=> ӯ:у _ C:* %^DI:0 ;
-!
-!!ChatGPT
-!!"ue from long u 1"
-!!ӯ:у <=> _ 0:э C:* %^DI:0 ;
-!!
-!!"ue from long u 2"
-!!0:э <=> ӯ:у _ C:* %^DI:0 ;
-!!ChatGPT
-!
+!"Deletion of PALMARK before V" 
+!!! **@RULENAME@** 
+!!!this is an orthographic rule, e.g. ӣджь : ӣжедант, кӯлль : кӯлле, кӯлль : куэлла
+!ь:0 <=> CPAL _ ( %^DI:0 ) %>:0 ( е: | а: ) ;
+!!ь:0 <=> CPAL _ ( %^WG:0 | %^DI:0 ) %>:0 ( е: | а: ) ;
+!!ь:0 <=> CPAL _ %^WG:0 %>:0 е:е ;
+!!        CPAL _ %^WG:0 %>:0 а:я ;
+!!        л:л  _ %^DI:0 %>:0 а:а ;
+!!        CPAL _ %>:0 е:е ;
+!!        CPAL _ %>:0 а:я ;
+
+
+!"Quantitative CG xxy:xy (of nonpal cлusters)"
+!!! **@RULENAME@**  e.g. са̄ррн:са̄рн, ко̄ллм:ко̄лм, сыййт:сыйт, etc. 
+!Cx:0 <=> V: Cx: _ Cy: %^WG: ; !doesn't work where V=а̄ (combining macron)
+! where Cx in ( в л й й й м н н п р ш ш )  
+!       Cy in ( т к в н т ч ц ч ч н к т )
+!       matched ;
+
 !!"uu from ua in 4D" !does not work
 !! __@RULENAME@__  
 !! а:0 <=> у _ C:* %^MON:0 ;
@@ -138,11 +147,6 @@ Cx:0 <=> V: _ Cx: (PALMARK:) %^WG: ; !doesn't work where V=а̄ (combining macro
 !!! **@RULENAME@** e.g. ко̄рэб:ко̄рбэсьт, etc. шоабаш-:шоабш-
 !!Vx:0  <=> C _ C+ %^EPHV:0 %>: V ;
 !!    where Vx in ( а А э Э ) ;
-!
-!!"Deletion of final palatalization before e"
-!!! **@RULENAME@** e.g. ӣджь : ӣжедант, кӯлль : кӯлле
-!!ь:0 <=> CPAL _ %^WG: %>: е: ;
-!!        CPAL _ %>: е: ;
 !
 !!"Palatalization (of nonpal clusters)"
 !! __@RULENAME@__ e.g. шт:шьт, etc.
@@ -230,9 +234,6 @@ Cx:0 <=> V: _ Cx: (PALMARK:) %^WG: ; !doesn't work where V=а̄ (combining macro
 !!    where Vx in ( а А э Э у У )
 !!          Vy in ( я Я е Е ю Ю ) 
 !!	matched ;
-!!
-!!orthographic rules
-!!
 !!"Palatal Mark Deletion"
 !! __@RULENAME@__  e.g. ӣджь : ӣджя, кӯлль : кӯлле
 !!Cx:0 <=> C: _ (Dummy:) %>:0 [ :я | :Я | :е | :Е ] ;

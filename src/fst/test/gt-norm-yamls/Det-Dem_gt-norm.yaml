@@ -9,11 +9,7 @@ Config:
 
 Tests:
 
-# todo:
-# Proofread the gold standard (below)
-# Then: run analyser, then correct. 
-
-  Determiner demonstrative proxal - тэдт:
+  Determiner demonstrative discoursive - тэдт:
     тэдт+Det+Dem+Sg+Nom: тэдт
     тэдт+Det+Dem+Sg+Gen: тэнн
     тэдт+Det+Dem+Sg+Acc: тэнн
@@ -22,7 +18,8 @@ Tests:
     тэдт+Det+Dem+Sg+Com: тэйн
     тэдт+Det+Dem+Sg+Abe: тэннха
     тэдт+Det+Dem+Sg+Ess: тэйн
-##    ке̄#Par?? see field notes
+    тэдт+Det+Dem+Sg+Par: тэдҍ
+
     тэдт+Det+Dem+Pl+Nom: тэгк
     тэдт+Det+Dem+Pl+Gen: тэйт
     тэдт+Det+Dem+Pl+Acc: тэйт
@@ -30,8 +27,25 @@ Tests:
     тэдт+Det+Dem+Pl+Loc: тэйнэнҍ
     тэдт+Det+Dem+Pl+Com: тэйтгуэйм
     тэдт+Det+Dem+Pl+Abe: тэйтха
-    тэдт+Det+Dem+Pl+Ess: тэйнэнҍ
 
+  Determiner demonstrative proxal - тадт:
+    тэдт+Det+Dem+Sg+Nom: тадт
+    тэдт+Det+Dem+Sg+Gen: танн
+    тэдт+Det+Dem+Sg+Acc: танн
+    тэдт+Det+Dem+Sg+Ill: таз
+    тэдт+Det+Dem+Sg+Loc: тасьт
+    тэдт+Det+Dem+Sg+Com: тайн
+    тэдт+Det+Dem+Sg+Abe: таннха
+    тэдт+Det+Dem+Sg+Ess: тайн
+    тэдт+Det+Dem+Sg+Par: тадҍ
+
+    тэдт+Det+Dem+Pl+Nom: тагк
+    тэдт+Det+Dem+Pl+Gen: тайт
+    тэдт+Det+Dem+Pl+Acc: тайт
+    тэдт+Det+Dem+Pl+Ill: тайт
+    тэдт+Det+Dem+Pl+Loc: тайнэнҍ
+    тэдт+Det+Dem+Pl+Com: тайтгуэйм
+    тэдт+Det+Dem+Pl+Abe: тайтха
 
   Determiner demonstrative distal - тудт:
     тудт+Det+Dem+Sg+Nom: тудт
@@ -42,7 +56,8 @@ Tests:
     тудт+Det+Dem+Sg+Com: туйн
     тудт+Det+Dem+Sg+Abe: туннха
     тудт+Det+Dem+Sg+Ess: туйн
-##    ке̄#Par?? see field notes
+    тудт+Det+Dem+Sg+Par: тудҍ
+
     тудт+Det+Dem+Pl+Nom: тугк
     тудт+Det+Dem+Pl+Gen: туйт
     тудт+Det+Dem+Pl+Acc: туйт
@@ -50,7 +65,6 @@ Tests:
     тудт+Det+Dem+Pl+Loc: туйнэнҍ
     тудт+Det+Dem+Pl+Com: туйтгуэйм
     тудт+Det+Dem+Pl+Abe: туйтха
-    тудт+Det+Dem+Pl+Ess: туйнэнҍ
 
 
 #MR: Deduced from its actual use in real texts, the common analysis of тэдта / тэгка as Dem+Nom (cf. Kuruč 1985, Sammallahti 1991, Šaršina 2008) is probably wrong. I am here following Kert 1971. тэдта / тэгка should rather be analyzed as 3rd person inanimate pronouns (cf. Finnish se, North Sámi dat).
